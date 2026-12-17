@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trung tâm Anh ngữ Bình Minh</title>
+</head>
+<body>
+    <header>
+        <h1>Trung tâm Anh ngữ Bình Minh</h1>
+        <p>Trung tâm Anh ngữ Bình Minh dành cho bé từ 6 đến 15 tuổi.</p>
+    </header>
+    <main>
+        <form action="/dang-ky-hoc-thu" method="post">
+            <p>
+                <label for="ho-ten-be">Họ tên</label>
+                <input type="text" id="ho-ten-be" name="ho_ten_be" required>
+            </p>
+
+            <p>
+                <label for="tuoi-be">Tuổi</label>
+                <input type="number" id="tuoi-be" name="tuoi_be" min="6" max="13" required>
+            </p>
+
+            <p>
+                <label for="cap-do">Cấp độ theo thang điểm IELTS</label>
+                <select id="cap-do" name="cap_do" required>
+                    <option value="A1">A1</option>
+                    <option value="A2">A2</option>
+                    <option value="B1">B1</option>
+                    <option value="B2">B2</option>
+                    <option value="C1">C1</option>
+                    <option value="C2">C2</option>
+                </select>
+            </p>
+
+               <h3>6 cấp độ chuẩn CEFR</h3>
+                <ul>
+                <li>A1 – Cơ bản (Beginner): Hiểu từ/câu quen thuộc, tự giới thiệu, hỏi đáp đơn giản.</li>
+                <li>A2 – Sơ cấp (Elementary): Giao tiếp trong tình huống đời sống quen thuộc (mua sắm, đi lại, gia đình) bằng câu ngắn.</li>
+                <li>B1 – Trung cấp (Intermediate): Xử lý tình huống khi đi du lịch, trao đổi ý kiến cơ bản, viết đoạn văn đơn giản.</li>
+                <li>B2 – Trung – Cao cấp (Upper-Intermediate): Thảo luận khá trôi chảy cả chủ đề cụ thể lẫn trừu tượng, đáp ứng tốt môi trường làm việc quốc tế.</li>
+                <li>C1 – Cao cấp (Advanced): Dùng ngôn ngữ linh hoạt, hiệu quả cho học thuật, nghiên cứu và công việc chuyên sâu.</li>
+                <li>C2 – Thành thạo (Proficient): Hiểu và diễn đạt gần như tự nhiên, chính xác trong mọi ngữ cảnh.</li>
+                </ul>
+            <p>
+                <label for="buoi-nao">Buổi</label>
+                <select id="buoi-nao" name="buoi_nao" required>
+                    <option value="sang">Sáng</option>
+                    <option value="chieu">Chiều</option>
+                    <option value="toi">Tối</option>
+                </select>
+            </p>
+
+            <p>
+                <label for="ngay-nao">Ngày</label>
+                <input type="date" id="ngay-nao" name="ngay_nao" required>
+            </p>
+
+            <p>
+                <label for="so-dien-thoai-phu-huynh">SDT</label>
+                <input type="tel" id="so-dien-thoai-phu-huynh" name="so_dien_thoai_phu_huynh" pattern="0[0-9]{9}" required>
+            </p>
+
+            <p>
+                <button type="submit">Gửi</button>
+                <button type="reset">Nhập lại</button>
+            </p>
+        </form>
+    </main>
+
+    <footer>
+        <h2>Thông tin liên hệ</h2>
+        <p>Địa chỉ: 123 Đường ABC, Phường XYZ, TP. DEF</p>
+        <p>SDT: 0123456789</p>
+        <p>Email: info@binhminh.edu.vn</p>
+    </footer>
+</body>
+</html>
